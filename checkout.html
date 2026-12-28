@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | NOÉRA</title>
+
+    <meta name="description" content="Complete your NOÉRA order with a simple and secure checkout experience.">
+
+    <link rel="icon" type="image/webp" href="assets/icon/NOERA-icon.webp">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <p>Complimentary Shipping on Orders Above Rs. 15,000</p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <!-- LOGO -->
+        <a href="index.html" class="logo">
+            <img src="assets/logo/NOERA-logo.webp" alt="NOÉRA">
+        </a>
+
+        <!-- HAMBURGER BUTTON -->
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- NAVIGATION -->
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <!-- HEADER ICONS -->
+        <div class="header-icons">
+            <a href="wishlist.html" class="wishlist-icon" aria-label="Wishlist">♡</a>
+            <a href="cart.html" class="bag-link">Bag</a>
+        </div>
+
+    </header>
+
+    <a href="cart.html" class="back-to-shop">
+        ← Back to Bag
+    </a>
+
+
+    <!-- CHECKOUT INTRO -->
+
+    <section class="checkout-intro">
+
+        <p>ALMOST YOURS</p>
+
+        <h1>Checkout</h1>
+
+        <p>Complete your details to place your order.</p>
+
+    </section>
+
+
+    <!-- CHECKOUT SECTION -->
+
+    <section class="checkout-section">
+
+        <div class="checkout-container">
+
+            <!-- CUSTOMER DETAILS -->
+
+            <div class="checkout-form">
+
+                <h2>Shipping Information</h2>
+
+                <div class="form-group">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email address">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" placeholder="Enter your phone number">
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Complete Address</label>
+                    <textarea id="address" rows="4" placeholder="House number, street, area"></textarea>
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="city">City</label>
+                        <input type="text" id="city" placeholder="Your city">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="postal-code">Postal Code</label>
+                        <input type="text" id="postal-code" placeholder="Postal code">
+                    </div>
+
+                </div>
+
+
+
+                <!-- PAYMENT METHOD -->
+
+                <div class="payment-section">
+
+                    <h2>Payment Method</h2>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="cod" checked>
+                        <span>Cash on Delivery</span>
+                    </label>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="bank">
+                        <span>Bank Transfer</span>
+                    </label>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="online">
+                        <span>Online Payment</span>
+                    </label>
+
+                </div>
+            </div>
+
+
+
+            <!-- ORDER SUMMARY -->
+
+            <div class="checkout-summary">
+
+                <h2>Your Order</h2>
+
+                <div class="checkout-product">
+
+                    <div class="checkout-product-image">
+                        <img src="assets/images/product-img-ivory-grace-dress.webp" alt="Ivory Grace Dress">
+                    </div>
+
+                    <div class="checkout-product-info">
+                        <h3>Ivory Grace Dress</h3>
+                        <p>Size: M</p>
+                        <p>Quantity: 1</p>
+                        <span>Rs. 18,500</span>
+                    </div>
+
+                </div>
+
+                <div class="checkout-summary-row">
+                    <p>Subtotal</p>
+                    <span>Rs. 18,500</span>
+                </div>
+
+                <div class="checkout-summary-row">
+                    <p>Shipping</p>
+                    <span>Free</span>
+                </div>
+
+                <div class="checkout-summary-divider"></div>
+
+                <div class="checkout-total">
+                    <h3>Total</h3>
+                    <span>Rs. 18,500</span>
+                </div>
+
+                <button type="button" class="place-order-btn">
+                    PLACE ORDER
+                </button>
+
+                <p class="checkout-note">
+                    Thank you for choosing NOÉRA.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <!-- BRAND INFO -->
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    <img src="assets/logo/NOERA-logo.webp" alt="NOÉRA">
+                </a>
+                <p>
+                    Elegance in every detail.
+                    Discover timeless modest fashion
+                    crafted for effortless elegance.
+                </p>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+
+            <!-- CUSTOMER CARE -->
+            <div class="footer-links">
+
+                <h3>Customer Care</h3>
+
+                <a href="cart.html">Shopping Bag</a>
+                <a href="wishlist.html">Wishlist</a>
+                <a href="contact.html">FAQs</a>
+                <a href="contact.html">Support</a>
+
+            </div>
+
+
+            <!-- CONTACT INFO -->
+            <div class="footer-contact">
+
+                <h3>Get In Touch</h3>
+
+                <p>
+                    <a href="mailto:hello@noera.com">
+                        Email: hello@noera.com
+                    </a>
+                </p>
+
+                <p>
+                    <a href="contact.html">Shipping & Delivery</a>
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+
+            <p>© 2026 NOÉRA. All Rights Reserved.</p>
+
+            <p>Elegance in Every Detail.</p>
+
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>
